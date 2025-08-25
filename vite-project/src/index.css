@@ -1,0 +1,67 @@
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+#root {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+.block-task {
+  display: flex;
+  flex-direction: column;
+}
+.block-task h1 {
+  text-align: center;
+}
+.block-task ul {
+  list-style-type: none;
+}
+.block-task li {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+.block-task li .btn-complete,
+.block-task li .green-check {
+  margin-left: auto;
+}
+.btn-complete {
+  padding: 10px;
+  font-weight: bold;
+  border: 0;
+  border-radius: 5px;
+  background: linear-gradient(
+    135deg,
+    rgba(43, 182, 115, 0.52),
+    rgba(57, 181, 74, 0.52),
+    rgba(0, 166, 81, 0.52)
+  );
+  opacity: 0.6;
+  cursor: pointer;
+}
+.green-check {
+  color: #22c55e;
+  font-weight: 700;
+  font-size: 22px;
+}
+.btn-update {
+  color: #1f2937;
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  padding: 0.6rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 100px;
+  display: block;
+  margin: 0 auto;
+}
+.task-done {
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 10px;
+}
